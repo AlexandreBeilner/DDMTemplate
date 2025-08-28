@@ -15,6 +15,11 @@ export interface CreateTaskData {
   priority: TaskPriority;
 }
 
+export interface LoginData {
+  name: string;
+  password: string;
+}
+
 export interface UpdateTaskData extends Partial<CreateTaskData> {
   completed?: boolean;
 }
