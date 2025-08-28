@@ -1,5 +1,4 @@
 import { Tabs } from 'expo-router';
-import React from 'react';
 import { Platform } from 'react-native';
 
 import { HapticTab } from '@/components/HapticTab';
@@ -51,6 +50,23 @@ export default function TabLayout() {
           ),
         }}
       />
+      <Tabs.Screen
+        name="sobre"
+        options={{
+          title: 'sobre',
+          tabBarIcon: ({ color, focused }) => (
+            <IconSymbol
+              size={focused ? 32 : 28}
+              name={focused ? "plus.circle.fill" : "plus.circle"}
+              color={color}
+            />
+          ),
+        }}
+      />
+
+
+
+
     </Tabs>
   );
 }
